@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "payanim",
+  "version": "1.0.0",
+  "name": "Pay Animation",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.payanim.PayAnimMod"] },
+  "depends": { "fabricloader": ">=0.17.0", "minecraft": "1.21.11", "fabric-api": "*" }
+}
